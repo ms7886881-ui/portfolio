@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    min-height: 100%;
+    background-color: #FFFCF0;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    color: #000084;
+    font-family: "Neucha", cursive;
+}
+
+.site {
+    --page-bg: #FFFCF0;
+    --text-color: #000084;
+    --line-color: #FFDEDE;
+    --nav-bg: #DEEAFE;
+    --nav-text: #000084;
+    --footer-bg: #DEEAFE;
+    --footer-text: #000084;
+    --contact-icon-bg: #000084;
+    --contact-icon-fg: #FFFCF0;
+
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    color: var(--text-color);
+    background-color: var(--page-bg);
+}
+
+.site--dark {
+    --page-bg: #030223;
+    --text-color: #DEEAFE;
+    --line-color: #DEEAFE;
+    --nav-bg: #000001;
+    --nav-text: #DEEAFE;
+    --footer-bg: #000001;
+    --footer-text: #DEEAFE;
+    --contact-icon-bg: #DEEAFE;
+    --contact-icon-fg: #030223;
+}
+
+.page {
+    display: flow-root;
+    width: min(80%, 1120px);
+    flex: 1 0 auto;
+    margin: 0 auto;
+    border-right: 8px solid var(--line-color);
+    border-left: 8px solid var(--line-color);
+    background-color: var(--page-bg);
+}

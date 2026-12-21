@@ -1,0 +1,10 @@
+.home {
+    width: min(84%, 580px);
+    margin: 44px auto 0;
+}
+
+.home__image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
